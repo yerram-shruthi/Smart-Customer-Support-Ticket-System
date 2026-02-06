@@ -1,0 +1,200 @@
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== ROSE GOLD BACKGROUND ===== */
+body {
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f7c1cc, #e6a4b4, #d48aa3);
+}
+
+/* ===== CENTER CONTAINER ===== */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* ===== LOGIN CARD ===== */
+.card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== HEADING ===== */
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #d48aa3;
+  box-shadow: 0 0 0 2px rgba(212, 138, 163, 0.3);
+}
+
+/* ===== BUTTON ===== */
+button {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e6a4b4, #d48aa3);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== TEXT ===== */
+.small-text {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 12px;
+  color: #555;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+/* ===== DASHBOARD LAYOUT ===== */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #e6a4b4, #d48aa3);
+  padding: 20px;
+  color: white;
+}
+
+.sidebar h3 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar button {
+  width: 100%;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* ===== MAIN CONTENT ===== */
+.main {
+  flex: 1;
+  padding: 30px;
+  position: relative;
+}
+
+/* Welcome top center */
+.welcome {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Center content block */
+.content {
+  max-width: 800px;
+  margin: 0 auto; /* CENTER */
+  text-align: center;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* ===== STATS ===== */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  min-width: 180px;
+  font-weight: bold;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+}
+/* LIGHT ROSE GOLD */
+body.light {
+  background: linear-gradient(135deg, #f6c1cc, #e6a4b4);
+  color: #000;
+}
+
+/* DARK ROSE GOLD */
+body.dark {
+  background: linear-gradient(135deg, #4a1f2a, #2c0f16);
+  color: #fff;
+}
+
+/* Sidebar */
+.sidebar {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+/* Cards */
+.stat-card,
+table {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+body.dark .stat-card,
+body.dark table {
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+}
